@@ -1,7 +1,7 @@
 # Estado del Proyecto — Araña ESP32
 
 **Fecha objetivo de entrega:** 8 de enero de 2027  
-**Equipo:** Tío + Sobrino
+**Equipo:** Bisop y Toni
 
 ---
 
