@@ -11,7 +11,7 @@ Modernización de la clásica araña cuadrúpeda impresa en 3D de **RegisHsu (12
 ```text
 arana-esp32/
 ├── README.md                                  # Guía principal y cableado
-├── ESTADO.md                                  # Diario compartido tío/sobrino y checklist
+├── ESTADO.md                                  # Diario compartido Bisop/Toni y checklist
 ├── docs/
 │   └── IDEAS_Y_REFERENCIAS.md                 # Qué han hecho otros con esta araña y cómo añadirlo
 └── firmware/
@@ -75,7 +75,7 @@ Orden por pata: **0 = Fémur (elevación/alpha)**, **1 = Tibia (rodilla/beta)**,
 
 ---
 
-## Flujo de trabajo compartido (tío y sobrino)
+## Flujo de trabajo compartido (Bisop y Toni)
 1. Antes de tocar nada: `git pull`
 2. Al terminar una prueba o ajustar offsets de servos: anotar cambios en [`ESTADO.md`](ESTADO.md) y subir con `git add . && git commit -m "..." && git push`.
 3. Ver [`docs/IDEAS_Y_REFERENCIAS.md`](docs/IDEAS_Y_REFERENCIAS.md) para mejoras que podemos ir sumando cuando la araña camine estable.
